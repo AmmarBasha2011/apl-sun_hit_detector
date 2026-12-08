@@ -1,0 +1,20 @@
+{
+  "name": "sun_hit_detector",
+  "package": "sun-hit-detector",
+  "version": "1.0.0",
+  "title": "مكتبة sun_hit_detector — مكتبة sun_hit_detector للغة APL للغة APL",
+  "description": "مكتبة sun_hit_detector للغة APL. كلمات عربية للغة APL تلف حزمة sun_hit_detector.",
+  "entry": "sun_hit_detector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sun-hit-detector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sun_hit_detector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sun_hit_detector"
+}
